@@ -1,0 +1,10 @@
+<div style="border: 5px solid gray; padding: 20px;">
+    <h1>White Component (Parent)</h1>
+    <!-- <input type="number" [value]="data.getNum1()" (input)="onNum1Input($event)" placeholder="Number 1">
+    <input type="number" [value]="data.getNum2()" (input)="onNum2Input($event)" placeholder="Number 2"> -->
+
+    <input type="number" [ngModel]="data.getNum1()" (ngModelChange)="data.setNum1($event)" placeholder="Number 1">
+    <input type="number" [ngModel]="data.getNum2()" (ngModelChange)="data.setNum2($event)" placeholder="Number 2">
+
+    <app-square-child></app-square-child>
+</div>
